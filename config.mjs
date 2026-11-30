@@ -59,7 +59,7 @@ export const intakt = {
 };
 
 export const prices = {
-  einzel: 120,
+  einzel: 140,
   paar: 180,
   minutes: 50
 };
