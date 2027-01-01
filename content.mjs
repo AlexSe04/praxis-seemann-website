@@ -189,8 +189,8 @@ const services = [
     text: 'Studium, Leistungsdruck, Veränderungen und persönliche Belastungen können viel Kraft kosten. Psychotherapie bietet Raum, Situationen zu ordnen und neue Handlungsmöglichkeiten zu entwickeln. Das kann etwa bei Prüfungsangst, Stress im Studium oder Fragen rund um Identität und die eigene Zukunft hilfreich sein.'
   },
   {
-    title: 'Onlineberatung',
-    text: 'Psychotherapie kann ergänzend zu persönlichen Terminen in der Praxis auch online stattfinden. Eine flexible Möglichkeit, wenn persönliche Termine vor Ort zeitweise nicht oder nur schwer möglich sind. Online- und Präsenzsitzungen wechseln sich dabei ab.'
+    title: 'Onlineberatung', price: 'online',
+    text: 'Onlineberatung kann ergänzend zu persönlichen Terminen in der Praxis stattfinden. Eine flexible Möglichkeit, wenn persönliche Termine vor Ort zeitweise nicht oder nur schwer möglich sind. Online- und Präsenzsitzungen wechseln sich dabei ab.'
   }
 ];
 
@@ -399,6 +399,7 @@ ${pageHero({ eyebrow: 'Kosten', title: 'Kosten der Psychotherapie' })}
       <div><dt>Einzeltherapie</dt><dd>${eur(h.prices.einzel)} · ${h.prices.minutes}&nbsp;Minuten</dd></div>
       <div><dt>Paartherapie &amp; Paargespräche</dt><dd>${eur(h.prices.paar)} · ${h.prices.minutes}&nbsp;Minuten</dd></div>
       <div><dt>Familientherapie</dt><dd>${eur(h.prices.paar)} · ${h.prices.minutes}&nbsp;Minuten</dd></div>
+      <div><dt>Onlineberatung</dt><dd>${eur(h.prices.online)} · ${h.prices.minutes}&nbsp;Minuten</dd></div>
     </dl>
     <p>Ich arbeite als Wahlpsychotherapeutin, also ohne direkte Verrechnung mit der Krankenkasse. Sie bezahlen das Honorar und erhalten eine Honorarnote, die Sie bei Ihrer Versicherung einreichen können.</p>
 

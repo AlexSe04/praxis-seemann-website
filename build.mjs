@@ -92,7 +92,7 @@ function baseGraph() {
       areaServed: { '@type': 'City', name: 'Wien' },
       hasMap: profiles.google,
       sameAs,
-      priceRange: `€ ${prices.einzel} – € ${prices.paar}`,
+      priceRange: `€ ${Math.min(prices.einzel, prices.paar, prices.online)} – € ${Math.max(prices.einzel, prices.paar, prices.online)}`,
       currenciesAccepted: 'EUR',
       founder: { '@id': ids.person },
       employee: { '@id': ids.person },
@@ -104,7 +104,7 @@ function baseGraph() {
           offer('Paartherapie & Paargespräche', prices.paar, '/#angebot'),
           offer('Familientherapie', prices.paar, '/#angebot'),
           offer('Psychotherapie für Studierende', prices.einzel, '/#angebot'),
-          offer('Onlineberatung', null, '/#angebot')
+          offer('Onlineberatung', prices.online, '/#angebot')
         ]
       }
     }
