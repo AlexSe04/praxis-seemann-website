@@ -71,7 +71,7 @@ const faq = [
   },
   {
     q: 'Studieren in Wien mit deutscher Krankenversicherung',
-    a: '<p>Sie studieren in Wien und sind in Deutschland versichert? Bitte klären Sie möglichst vor Behandlungsbeginn direkt mit Ihrer Krankenversicherung, ob und in welchem Umfang Kosten für Psychotherapie in Österreich übernommen werden.</p>'
+    a: '<p>Sie studieren in Wien und sind in Deutschland versichert? Bitte klären Sie möglichst vor Behandlungsbeginn direkt mit Ihrer Krankenversicherung, ob und in welchem Umfang Kosten für Psychotherapie in Österreich übernommen werden. Bei Fragen unterstütze ich Sie gerne und stelle für Sie den Antrag auf Kostenübernahme der Psychotherapie bei Ihrer deutschen Krankenkasse.</p>'
   },
   {
     q: 'Terminabsage',
