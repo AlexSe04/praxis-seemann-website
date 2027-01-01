@@ -185,7 +185,7 @@ const services = [
     text: 'Familientherapie unterstützt dabei, festgefahrene Dynamiken sichtbar zu machen, Kommunikation zu verbessern und gemeinsam tragfähige Lösungen zu entwickeln.'
   },
   {
-    title: 'Psychotherapie für Studierende',
+    title: 'Psychotherapie für Studierende', priceNote: 'Preis auf Anfrage',
     text: 'Studium, Leistungsdruck, Veränderungen und persönliche Belastungen können viel Kraft kosten. Psychotherapie bietet Raum, Situationen zu ordnen und neue Handlungsmöglichkeiten zu entwickeln. Das kann etwa bei Prüfungsangst, Stress im Studium oder Fragen rund um Identität und die eigene Zukunft hilfreich sein.'
   },
   {
@@ -266,7 +266,7 @@ const home = {
             <h3>${s.title}</h3>
             <p class="service-text">${s.text}</p>
           </div>
-          <span class="service-meta">${s.price ? `${eur(h.prices[s.price])} · ${h.prices.minutes}&nbsp;Minuten` : ''}</span>
+          <span class="service-meta">${s.price ? `${eur(h.prices[s.price])} · ${h.prices.minutes}&nbsp;Minuten` : s.priceNote || ''}</span>
         </div>
       </li>`).join('\n      ')}
     </ul>
