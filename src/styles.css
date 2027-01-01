@@ -304,10 +304,11 @@ section[id] { scroll-margin-top: 72px; }
 
 /* Kosten */
 .price-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr); margin-bottom: clamp(2rem, 4vw, 3rem);
+  display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: clamp(2rem, 4vw, 3rem);
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
 }
-.price { padding: clamp(1.5rem, 3.5vw, 2.5rem) clamp(1rem, 3vw, 2.5rem); text-align: center; }
+.price { padding: clamp(1.5rem, 3.5vw, 2.5rem) clamp(1rem, 3vw, 2.5rem); text-align: center; display: flex; flex-direction: column; }
+.price .price-amount { margin-top: auto; }
 .price + .price { border-left: 1px solid var(--line); }
 .price h3 { font-size: clamp(1.1rem, 1.6vw, 1.25rem); margin-bottom: .75rem; }
 .price-amount { font-family: var(--serif); font-size: clamp(2.5rem, 5vw, 3.75rem); font-weight: 300; line-height: 1; margin: 0 0 .5rem; letter-spacing: -.02em; }
