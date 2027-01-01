@@ -110,14 +110,14 @@ const topics = [
     h1: 'Psychotherapie bei depressiven Verstimmungen und Depression',
     title: 'Psychotherapie bei Depression in Wien | Alexandra Seemann',
     description: 'Niedergeschlagen, antriebslos, innerlich leer? Psychotherapie bei depressiven Verstimmungen und Depression in 1090 Wien. Termin online buchen.',
-    text: 'Vielleicht fühlen Sie sich seit längerer Zeit niedergeschlagen, antriebslos oder innerlich leer, und Dinge, die Ihnen früher Freude gemacht haben, verlieren an Bedeutung. Solche Phasen können jeden Menschen treffen und sind kein Zeichen von Schwäche. Ob es sich um eine vorübergehende Verstimmung oder um eine Depression handelt, klären wir sorgfältig. In der Psychotherapie finden Sie einen geschützten Raum, um Belastendes zu verstehen und wieder Zugang zu Ihren Kräften zu finden.'
+    text: 'Vielleicht fühlen Sie sich seit längerer Zeit niedergeschlagen, antriebslos oder innerlich leer, und Dinge, die Ihnen früher Freude gemacht haben, verlieren an Bedeutung. Solche Phasen können jeden Menschen treffen. In der Psychotherapie finden Sie einen geschützten Raum, um Belastendes zu verstehen und wieder Zugang zu Ihren Kräften zu finden.'
   },
   {
     slug: 'stress-erschoepfung', term: 'Stress und Erschöpfung', crumb: 'Stress und Erschöpfung',
     h1: 'Psychotherapie bei Stress, Erschöpfung und Burnout',
     title: 'Stress & Burnout: Psychotherapie Wien | Alexandra Seemann',
     description: 'Chronischer Stress, Erschöpfung oder Burnout? Psychotherapie zur Stressbewältigung in 1090 Wien bei Mag.a Alexandra Seemann. Termin online buchen.',
-    text: 'Ständige Anspannung, hoher Leistungsdruck und das Gefühl, allem nicht mehr gerecht zu werden, können auf Dauer zu tiefer emotionaler Erschöpfung führen. Manche Menschen erleben das als Burnout, andere als anhaltende Überforderung. Gemeinsam betrachten wir, was Sie belastet, welche Muster dahinterstehen und was Ihnen guttut. So entstehen Wege, achtsamer mit Ihren Grenzen umzugehen und im Alltag wieder mehr Ruhe und Kraft zu finden.'
+    text: 'Ständige Anspannung, hoher Leistungsdruck und das Gefühl, allem nicht mehr gerecht zu werden, können auf Dauer zu tiefer emotionaler Erschöpfung führen. Gemeinsam betrachten wir, was Sie belastet, welche Muster dahinterstehen und was Ihnen guttut. So entstehen Wege, achtsamer mit Ihren Grenzen umzugehen und im Alltag wieder mehr Ruhe und Kraft zu finden.'
   },
   {
     slug: 'schlafprobleme', term: 'Schlafprobleme', crumb: 'Schlafprobleme',
@@ -131,7 +131,7 @@ const topics = [
     h1: 'Psychotherapie zur Stärkung des Selbstwertgefühls',
     title: 'Selbstwert stärken: Psychotherapie Wien | Alexandra Seemann',
     description: 'Selbstzweifel, Unsicherheit oder Angst vor Ablehnung? Psychotherapie zur Stärkung des Selbstwertgefühls in 1090 Wien. Termin online buchen.',
-    text: 'Selbstzweifel, ständige Unsicherheit oder die Angst, abgelehnt zu werden, können das Leben spürbar einengen. Vielleicht stellen Sie hohe Ansprüche an sich und haben trotzdem selten das Gefühl, genug zu sein. Ein geringes Selbstwertgefühl hat oft eine lange Geschichte und ist gut nachvollziehbar. In der Psychotherapie schauen wir gemeinsam auf diese Erfahrungen und entwickeln einen freundlicheren Blick auf Sie selbst, der Ihnen helfen kann, Ihren Fähigkeiten mehr zu vertrauen.'
+    text: 'Selbstzweifel, ständige Unsicherheit oder die Angst, abgelehnt zu werden, können das Leben spürbar einengen. Vielleicht stellen Sie hohe Ansprüche an sich und haben trotzdem selten das Gefühl, genug zu sein. Ein geringes Selbstwertgefühl hat oft eine lange Geschichte. In der Psychotherapie schauen wir gemeinsam auf diese Erfahrungen und entwickeln einen freundlicheren Blick auf Sie selbst, der Ihnen helfen kann, Ihren Fähigkeiten mehr zu vertrauen.'
   },
   {
     slug: 'trauer', term: 'Trauer', crumb: 'Trauer',
@@ -145,7 +145,7 @@ const topics = [
     h1: 'Psychotherapie bei Lebenskrisen',
     title: 'Psychotherapie bei Lebenskrisen in Wien | Alexandra Seemann',
     description: 'Trennung, Scheidung oder belastende Lebensereignisse? Psychotherapie in Lebenskrisen in 1090 Wien bei Mag.a Alexandra Seemann. Termin online buchen.',
-    text: 'Eine Trennung, eine Scheidung, berufliche Umbrüche oder andere einschneidende Erfahrungen können den Boden unter den Füßen ins Wanken bringen. In solchen Lebensphasen ist es verständlich, sich überfordert, verunsichert oder allein zu fühlen. Die Psychotherapie bietet Ihnen Raum, das Erlebte zu ordnen und Ihre eigenen Ressourcen wieder wahrzunehmen. Gemeinsam entwickeln wir Perspektiven, wie Sie diese Veränderung bewältigen und Ihren Weg weitergehen können.'
+    text: 'Eine Trennung, eine Scheidung, berufliche Umbrüche oder andere einschneidende Ereignisse können den Boden unter den Füßen ins Wanken bringen. Die Psychotherapie bietet Ihnen Raum, das Erlebte zu ordnen und Ihre eigenen Ressourcen wieder wahrzunehmen. Gemeinsam entwickeln wir Perspektiven, wie Sie diese Veränderung bewältigen können.'
   }
 ];
 
