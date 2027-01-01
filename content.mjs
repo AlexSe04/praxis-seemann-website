@@ -27,7 +27,7 @@ function ctaBand(h, { title = 'Termin vereinbaren', text } = {}) {
   <div class="wrap cta-inner">
     <div>
       <p class="cta-title">${title}</p>
-      <p>${text || `Einzeltherapie ${eur(h.prices.einzel)} · Paar- &amp; Familientherapie ${eur(h.prices.paar)} · je ${h.prices.minutes}&nbsp;Minuten`}</p>
+      <p>${text || `Einzeltherapie ${eur(h.prices.einzel)} · Paar- &amp; Familientherapie ${eur(h.prices.paar)} · Onlineberatung ${eur(h.prices.online)} · je ${h.prices.minutes}&nbsp;Minuten`}</p>
     </div>
     <div class="cta-actions">
       <a class="btn"${h.bookingAttrs}>Termin buchen</a>
@@ -220,6 +220,7 @@ const home = {
       <dl class="hero-prices">
         <div><dt>Einzeltherapie</dt><dd>${eur(h.prices.einzel)} / ${h.prices.minutes}&nbsp;Min.</dd></div>
         <div><dt>Paar- &amp; Familientherapie</dt><dd>${eur(h.prices.paar)} / ${h.prices.minutes}&nbsp;Min.</dd></div>
+        <div><dt>Onlineberatung</dt><dd>${eur(h.prices.online)} / ${h.prices.minutes}&nbsp;Min.</dd></div>
       </dl>
     </div>
     <div class="hero-ship" aria-hidden="true">
@@ -308,6 +309,11 @@ const home = {
       <div class="price">
         <h3>Paar- &amp; Familientherapie</h3>
         <p class="price-amount">${eur(h.prices.paar)}</p>
+        <p class="price-unit">${h.prices.minutes} Minuten</p>
+      </div>
+      <div class="price">
+        <h3>Onlineberatung</h3>
+        <p class="price-amount">${eur(h.prices.online)}</p>
         <p class="price-unit">${h.prices.minutes} Minuten</p>
       </div>
     </div>
