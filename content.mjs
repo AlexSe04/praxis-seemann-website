@@ -174,7 +174,7 @@ const linkTopics = (text) => topics.reduce(
 const services = [
   {
     title: 'Einzeltherapie', price: 'einzel',
-    text: linkTopics('Raum für persönliche Themen, Belastungen, Krisen und Veränderungsprozesse. Gemeinsam entwickeln wir neue Perspektiven und konkrete Möglichkeiten für Ihren Alltag. Häufige Anliegen sind zum Beispiel Ängste, depressive Verstimmungen, Stress und Erschöpfung, Schlafprobleme, ein geringes Selbstwertgefühl, Trauer oder belastende Lebensereignisse.')
+    text: linkTopics('Raum für persönliche Themen, Belastungen, Krisen und Veränderungsprozesse. Gemeinsam entwickeln wir neue Perspektiven und konkrete Möglichkeiten für Ihren Alltag. Häufige Anliegen sind zum Beispiel Ängste, depressive Verstimmungen, Stress und Erschöpfung, belastendes Essverhalten, Schlafprobleme, ein geringes Selbstwertgefühl, Trauer oder belastende Lebensereignisse.')
   },
   {
     title: 'Paartherapie &amp; Paargespräche', price: 'paar',
